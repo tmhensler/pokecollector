@@ -5,7 +5,7 @@ Refs #544.
 UK collectors see Cardmarket prices in euros and TCGplayer prices in dollars, but not what a card sells for in the UK. This adds an optional price box in pounds from WhatTrack to the Prices tab of an opened card. We make WhatTrack, and we built this change with Claude Code.
 
 - **Off by default, per user.** A user adds their own free key under **Settings → UK Prices**. The key is tested before it is saved, and no endpoint returns it. Without a key, nothing is sent to us.
-- **What is sent.** When that user opens a card: the set code, number, and language of that card, with their key. No collection data.
+- **What is sent.** When that user opens a card: the set code, number, language, and if needed name of that card, with their key. No collection data.
 - **Display only.** The prices are not written to `cards` or the price history and do not touch valuations, totals, or alerts. There is no database migration.
 - **Label.** Each price says "UK sales" or "Estimate". The box links to our site, which our free plan asks for.
 - **Matching.** A price appears only when set, number, and name point to exactly one card. Otherwise the box stays away. Special prints under the same number, such as stamped cards, are left out.
